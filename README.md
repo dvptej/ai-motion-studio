@@ -148,3 +148,7 @@ See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for the full breakdown.
 ## Built By
 
 Curated by **[@GMIDave](https://x.com/GMIDave)** — follow on X for AI workflows, motion studio setups, and open-source tools.
+
+## Optional hosted video provider
+
+[Monid qualification lane](docs/MONID.md): read-only discovery, inspection, wallet checks and offline benchmark planning. No live execution, top-ups, or automatic paid fallback.
