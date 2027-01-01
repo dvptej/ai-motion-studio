@@ -31,3 +31,7 @@ You are working inside **AI Motion Studio** (curated by [@GMIDave](https://x.com
 2. Build in `templates/` or a project subfolder; render to `renders/`.
 3. Master every final video through `pipelines/render-and-master.sh` (60fps, `yuv420p`, `-movflags +faststart`, `-14 LUFS` loudness normalization) so it plays cleanly on X, YouTube, and mobile.
 4. Verify output with `ffprobe` before reporting completion.
+
+## Optional hosted video provider
+
+Monid is opt-in, never a default or automatic fallback. Use `pipelines/monid-preflight.py` and [docs/MONID.md](docs/MONID.md) for read-only endpoint discovery, inspection, and budget planning. The adapter cannot submit runs. Preserve local-first workflow; do not send media or spend until promotional-only funding, provider billing ceilings, and rights are verified.

@@ -1,0 +1,21 @@
+{
+  "status": "ESTIMATE_ONLY",
+  "duration_seconds": 5,
+  "jobs": [
+    {
+      "model": "Kling image-to-video",
+      "count": 2,
+      "estimated_usd_per_clip": "0.21"
+    },
+    {
+      "model": "MiniMax",
+      "count": 1,
+      "estimated_usd_per_clip": "0.125"
+    },
+    {
+      "model": "Gemini",
+      "count": 1,
+      "estimated_usd_per_clip": "0.20"
+    }
+  ]
+}
